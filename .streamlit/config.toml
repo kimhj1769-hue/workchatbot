@@ -1,0 +1,19 @@
+[theme]
+primaryColor = "#0066cc"
+backgroundColor = "#1e1e1e"
+secondaryBackgroundColor = "#2d2d2d"
+textColor = "#ffffff"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+logger.level = "info"
+
+[server]
+port = 8501
+headless = false
+runOnSave = true
+maxUploadSize = 200
+
+[logger]
+level = "info"
